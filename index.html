@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>10000 Coders </title>
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <header class="header">10000 Coders</header>
+
+  <main class="container">
+
+ 
+    <section class="form-section">
+      <h2>Contact 10000 Coders</h2>
+
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+
+        <label>Hobbies</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="Coding"> Coding</label>
+          <label><input type="checkbox" value="Design"> Design</label>
+          <label><input type="checkbox" value="Reading"> Reading</label>
+        </div>
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Write something..."></textarea>
+
+        <button type="submit" class="btn-submit">Submit</button>
+      </form>
+    </section>
+
+
+    <section class="media-grid">
+      <div class="box">
+        <h3>10000 Coders — Embedded Site</h3>
+        <iframe id="myFrame" src="https://www.10000coders.in/" title="10000 Coders Site"></iframe>
+        
+      </div>
+
+      <div class="box">
+        <h3>10000 Coders — Audio</h3>
+        <audio id="audioPlayer" controls src="./assets/ytmp3free.cc_best-curriculum-for-full-stack-development-10000-coders-feedback-youtubemp3free.org.mp3">
+         audio element.
+        </audio>
+     
+      </div>
+
+      <div class="box">
+        <h3>10000 Coders — Video</h3>
+        <video id="videoPlayer" controls src="./assets/mohan 10000.mp4">
+          video element.
+        </video>
+      </div>
+    </section>
+  </main>
+
+ 
+
+  <script src="./scripts/app.js"></script>
+</body>
+</html>
